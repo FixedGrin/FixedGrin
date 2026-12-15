@@ -2,12 +2,13 @@
 
 I'm a cybersecurity professional based in Melbourne, Australia, with a particular interest in cloud security engineering, artificial intelligence and software development.
 
-My professional background spans security operations and vulnerability management. Outside of work, I'm developing deeper engineering expertise through hands-on projects, experimentation and technical exploration.
+My professional background spans security operations and vulnerability management. In my personal labs, I build small systems and test whether their security controls work as intended.
 
 ### 🔧 What I'm currently building
 
-- [AWS Serverless Security Lab](https://github.com/FixedGrin/aws-serverless-security-lab) — Exploring secure serverless architectures, least-privilege IAM, infrastructure as code and automated security controls.
-- [Secure EKS Learning Lab](https://github.com/FixedGrin/secure-eks-learning-lab) — Building, securing and validating Kubernetes infrastructure through practical experiments and iterative hardening.
+- [AWS Serverless Security Lab](https://github.com/FixedGrin/aws-serverless-security-lab) — I deployed a serverless API on AWS with Terraform and verified that API Gateway rejects unsigned requests.
+- [Secure EKS Learning Lab](https://github.com/FixedGrin/secure-eks-learning-lab) — I’m working through local Kubernetes labs on Pods and Deployments, with a Terraform configuration for exploring Amazon EKS.
+- [AI Agent Security Lab](https://github.com/FixedGrin/ai-agent-security-lab) — I use Python to replay simulated agent requests and test whether a read-only assistant can close a ticket or access another ticket outside its assignment.
 
 ### 🔍 Areas of interest
 
@@ -15,18 +16,23 @@ My professional background spans security operations and vulnerability managemen
 - Kubernetes and container security
 - Infrastructure as code and security automation
 - Detection engineering and adversarial security
-- AI security and autonomous systems
+- AI agent security, tool permissions and trust boundaries
 - Software engineering and distributed systems
 
 ### 🛠 Technologies and tools
 
-AWS · Azure · Terraform · Kubernetes · Docker · Python · TypeScript · Linux · Git · Microsoft Sentinel · KQL
+AWS · Azure · Terraform · Kubernetes · Docker · Python · TypeScript · Linux · Git · GitHub Actions · Trivy · Microsoft Sentinel · KQL
 
-### 🎓 Certifications
+### 🎓 Education
+
+- Graduate Certificate in Cyber Security — RMIT University
+
+### 📜 Certifications
 
 - CompTIA Security+
 - Blue Team Level 1 (BTL1)
-- Microsoft SC-200
+- Microsoft Certified: Security Operations Analyst Associate (SC-200)
+- Microsoft Certified: Azure Fundamentals (AZ-900)
 
 ### 🌱 My approach to learning
 
