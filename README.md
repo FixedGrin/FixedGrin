@@ -32,7 +32,6 @@ AWS · Azure · Terraform · Kubernetes · Docker · Python · TypeScript · Lin
 - CompTIA Security+
 - Blue Team Level 1 (BTL1)
 - Microsoft Certified: Security Operations Analyst Associate (SC-200)
-- Microsoft Certified: Azure Fundamentals (AZ-900)
 
 ### 🌱 My approach to learning
 
